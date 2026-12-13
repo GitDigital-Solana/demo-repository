@@ -17,3 +17,4 @@ jobs:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           assignees: RickCreator1987
           numOfAssignee: 1
+pozil/auto-assign-issue@0bf2c8f7b51b5e889b2b236a38926e4a18ecbe7d
